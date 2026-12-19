@@ -1,0 +1,347 @@
+
+/* Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f1e7;
+    color: #3e2723;
+    line-height: 1.6;
+}
+
+/* Website header */
+header {
+    background-color: #3e2723;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+/* Navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #d7a86e;
+}
+
+/* Website sections */
+section {
+    padding: 70px 40px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Home section */
+
+#home {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("images/coffee.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 120px 40px;
+    text-align: center;
+}
+
+
+/* Button */
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3e2723;
+}
+
+/* Footer */
+footer {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile layout */
+
+/* Contact links */
+.contact-card a {
+    color: #6f4e37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    color: #c58b52;
+    text-decoration: underline;
+}
+
+
+/* Improve homepage text */
+#home h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Improve button */
+#home button {
+    background-color: #c58b52;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#home button:hover {
+    background-color: #a66f3f;
+    transform: scale(1.05);
+}
+
+/* Menu section */
+#menu {
+    background-color: #fffaf3;
+}
+
+/* Menu cards container */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+/* Individual menu card */
+.menu-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+/* Card hover effect */
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Menu item name */
+.menu-card h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+/* Menu description */
+.menu-card p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Menu price */
+.menu-card h4 {
+    color: #a66f3f;
+    font-size: 22px;
+}
+
+/* Contact section */
+#contact {
+    background-color: #ead7bd;
+}
+
+/* Contact cards layout */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+/* Individual contact cards */
+.contact-card {
+    background-color: #fffaf3;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.contact-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Contact headings */
+.contact-card h3 {
+    color: #6f4e37;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Contact text */
+.contact-card p {
+    font-size: 15px;
+}
+
+/* Contact links */
+.contact-card a {
+    color: #6f4e37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    color: #c58b52;
+    text-decoration: underline;
+}
+
+/* Hamburger menu button */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    font-size: 26px;
+    padding: 5px 10px;
+    margin: 0;
+}
+
+/* Mobile navigation */
+@media (max-width: 600px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Smooth page scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Section entrance animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animate main sections */
+section {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Button animation */
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+/* Professional footer */
+footer {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 15px;
+}
+
+.footer-links,
+.social-links {
+    margin: 20px 0;
+}
+
+.footer-links a,
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.social-links a:hover {
+    color: #d7a86e;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 25px;
+}
